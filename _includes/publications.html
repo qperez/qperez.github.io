@@ -23,7 +23,7 @@
   </div>
   <button id="pub-clear" type="button">Clear filters</button>
 </form>
-<p class="pub-count" role="status"><span id="pub-count">{{ pubs.size }}</span> publications</p>
+<p class="pub-count" role="status"><span id="pub-count">{{ pubs.size }} publications</span></p>
 
 <div id="pub-list">
 {% for p in pubs %}
@@ -43,5 +43,6 @@
 </article>
 {% endfor %}
 </div>
+<nav id="pub-pager" class="pub-pager" aria-label="Publications pages" hidden></nav>
 <p id="pub-none" role="status" hidden>No publications match the filters.</p>
 <script src="{{ '/assets/js/publications.js' | relative_url }}"></script>

@@ -1,11 +1,14 @@
 (function () {
+  var PER_PAGE = 10;
   var q = document.getElementById("pub-search"),
       year = document.getElementById("pub-year"),
       type = document.getElementById("pub-type"),
       clear = document.getElementById("pub-clear"),
       count = document.getElementById("pub-count"),
       none = document.getElementById("pub-none"),
-      items = Array.prototype.slice.call(document.querySelectorAll(".pub-item"));
+      pager = document.getElementById("pub-pager"),
+      items = Array.prototype.slice.call(document.querySelectorAll(".pub-item")),
+      matches = items, page = 1;
   if (!q) return;
 
   function norm(s) {
@@ -13,21 +16,63 @@
   }
   items.forEach(function (el) { el._text = norm(el.dataset.search); });
 
-  function apply() {
-    var terms = norm(q.value).split(/\s+/).filter(Boolean), n = 0;
-    items.forEach(function (el) {
-      var ok = (!year.value || el.dataset.year === year.value) &&
-               (!type.value || el.dataset.type === type.value) &&
-               terms.every(function (t) { return el._text.indexOf(t) !== -1; });
-      el.hidden = !ok;
-      if (ok) n++;
+  function filter() {
+    var terms = norm(q.value).split(/\s+/).filter(Boolean);
+    matches = items.filter(function (el) {
+      return (!year.value || el.dataset.year === year.value) &&
+             (!type.value || el.dataset.type === type.value) &&
+             terms.every(function (t) { return el._text.indexOf(t) !== -1; });
     });
-    count.textContent = n;
-    none.hidden = n !== 0;
+    page = 1;
+    render();
   }
 
-  q.addEventListener("input", apply);
-  year.addEventListener("change", apply);
-  type.addEventListener("change", apply);
-  clear.addEventListener("click", function () { q.value = ""; year.value = ""; type.value = ""; apply(); });
+  function button(label, text, target, opts) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.textContent = text;
+    b.setAttribute("aria-label", label);
+    if (opts.current) b.setAttribute("aria-current", "page");
+    if (opts.disabled) b.disabled = true;
+    else b.addEventListener("click", function () { go(target); });
+    return b;
+  }
+
+  function render() {
+    var pages = Math.max(1, Math.ceil(matches.length / PER_PAGE)),
+        start = (page - 1) * PER_PAGE,
+        shown = matches.slice(start, start + PER_PAGE);
+    items.forEach(function (el) { el.hidden = shown.indexOf(el) === -1; });
+
+    count.textContent = matches.length === 0 ? "0 publications" :
+      "Showing " + (start + 1) + "–" + (start + shown.length) + " of " + matches.length + " publications";
+    none.hidden = matches.length !== 0;
+
+    pager.textContent = "";
+    pager.hidden = pages <= 1;
+    if (pages <= 1) return;
+    pager.appendChild(button("Previous page", "Previous", page - 1, { disabled: page === 1 }));
+    for (var i = 1; i <= pages; i++) {
+      pager.appendChild(button("Page " + i, String(i), i, { current: i === page }));
+    }
+    pager.appendChild(button("Next page", "Next", page + 1, { disabled: page === pages }));
+  }
+
+  function go(n) {
+    page = n;
+    render();
+    var first = matches[(page - 1) * PER_PAGE];
+    if (first) {
+      var h = first.querySelector("h2");
+      h.tabIndex = -1;
+      h.focus();
+      first.scrollIntoView({ block: "start" });
+    }
+  }
+
+  q.addEventListener("input", filter);
+  year.addEventListener("change", filter);
+  type.addEventListener("change", filter);
+  clear.addEventListener("click", function () { q.value = ""; year.value = ""; type.value = ""; filter(); });
+  render();
 })();
