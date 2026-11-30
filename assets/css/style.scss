@@ -18,7 +18,8 @@
 }
 .pub-filters button { min-height: 2.25rem; font-size: .9rem; padding: 0 .2rem; font: inherit; color: $body-link-color; background: none; border: 0; text-decoration: underline; cursor: pointer; }
 .pub-count { margin: 0 0 .5rem; color: $body-text-color; font-size: .85rem; }
-.pub-item { display: grid; grid-template-columns: 5.5rem 1fr; gap: .75rem; padding: .6rem 0; font-size: .9rem; border-top: 1px solid $border-color; }
+.pub-item { display: grid; grid-template-columns: 5.5rem 1fr; gap: .75rem; padding: .6rem .75rem; font-size: .9rem; border-top: 1px solid $border-color; }
+.pub-item.pub-alt { background: $code-bg-color; }
 .pub-item[hidden], #pub-none[hidden] { display: none; }
 .pub-meta { display: flex; flex-direction: column; gap: .1rem; }
 .pub-meta strong { color: $section-headings-color; }

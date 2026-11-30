@@ -43,7 +43,11 @@
         pages = Math.max(1, Math.ceil(matches.length / perPage)),
         start = (page - 1) * perPage,
         shown = matches.slice(start, start + perPage);
-    items.forEach(function (el) { el.hidden = shown.indexOf(el) === -1; });
+    items.forEach(function (el) {
+      var i = shown.indexOf(el);
+      el.hidden = i === -1;
+      el.classList.toggle("pub-alt", i % 2 === 1);
+    });
 
     count.textContent = matches.length === 0 ? "0 publications" :
       "Showing " + (start + 1) + "–" + (start + shown.length) + " of " + matches.length + " publications";
