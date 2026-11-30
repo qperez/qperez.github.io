@@ -78,15 +78,10 @@ I obtained my Ph.D. in 2021 from the IMT Mines Alès (France) under the supervis
 **Certification ID: [57998](http://scr.istqb.org/?name=&number=57998)**
 
 # Publications
-You can also find my publications on [HAL](https://cv.archives-ouvertes.fr/quentin-perez).
-You can also find my publications on [HAL](https://cv.archives-ouvertes.fr/quentin-perez).
+You can also find my publications on [HAL](https://cv.archives-ouvertes.fr/quentin-perez). This list is generated automatically from HAL every week.
 
-<iframe src="https://haltools.inria.fr/Public/afficheRequetePubli.php?auteur_exp=quentin%20perez&labos_exp=khora;diverse;insa;imt&CB_auteur=oui&CB_titre=oui&CB_article=oui&langue=Anglais;Francais&tri_exp=annee_publi&ordre_aff=TA&Fen=Aff&solrQuery=NOT+docType_s:POSTER&css=//qperez.github.io/assets/css/publi_hal.css"        width="100%" 
-        height="800" 
-        frameborder="0"
-        style="border:none;">
-</iframe>
-Augmented software engineering
+{% include publications.html %}
+
 # Teaching
 
 ## Present teaching
