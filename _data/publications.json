@@ -1,0 +1,522 @@
+[
+  {
+    "id": "hal-05676507",
+    "title": "A Model-Based Framework for Developing DTs in Industry 4.0",
+    "authors": [
+      "Lina Bilal",
+      "Benoit Combemale",
+      "Jean-Marc Jézéquel",
+      "Quentin Perez"
+    ],
+    "year": 2026,
+    "type": "Conference paper",
+    "venue": "22nd European Conference on Modelling Foundations and Applications (ECMFA 2026)",
+    "url": "https://hal.science/hal-05676507v1",
+    "pdf": "https://hal.science/hal-05676507/document",
+    "doi": "10.5381/jot.2026.25.3.a18",
+    "keywords": [
+      "Industry 40",
+      "Development Process",
+      "Automation",
+      "Digital Twins",
+      "Industry 40 JOT reference format"
+    ]
+  },
+  {
+    "id": "hal-05655978",
+    "title": "Energy Made Tangible: Multimodal Output for Understanding Software Energy (MOUSE)",
+    "authors": [
+      "Quentin Perez",
+      "Pierre-Antoine Cabaret"
+    ],
+    "year": 2026,
+    "type": "Poster",
+    "venue": "2026 - 1er Congrès des Sciences du Logiciel",
+    "url": "https://hal.science/hal-05655978v1",
+    "pdf": "https://hal.science/hal-05655978/document",
+    "doi": "",
+    "keywords": []
+  },
+  {
+    "id": "hal-05776341",
+    "title": "Energy Made Tangible: Multimodal Output for Understanding Software Energy consumption (MOUSE)",
+    "authors": [
+      "Quentin Perez",
+      "Pierre-Antoine Cabaret"
+    ],
+    "year": 2026,
+    "type": "Conference paper",
+    "venue": "IHM’26 - 37e Conférence Internationale Francophone sur l'Interaction Humain-Machine",
+    "url": "https://hal.science/hal-05776341v1",
+    "pdf": "https://hal.science/hal-05776341/document",
+    "doi": "",
+    "keywords": [
+      "Haptics",
+      "Green IT",
+      "Eco-feedback",
+      "Haptique",
+      "Green IT",
+      "Eco-feedback"
+    ]
+  },
+  {
+    "id": "hal-05478146",
+    "title": "Modeling Sampling Workflows for Code Repositories",
+    "authors": [
+      "Romain Lefeuvre",
+      "Maïwenn Le Goasteller",
+      "Jessie Galasso",
+      "Benoit Combemale",
+      "Quentin Perez",
+      "Houari Sahraoui"
+    ],
+    "year": 2026,
+    "type": "Conference paper",
+    "venue": "MSR ’26 - 23rd International Conference on Mining Software Repositories",
+    "url": "https://hal.science/hal-05478146v2",
+    "pdf": "https://hal.science/hal-05478146/document",
+    "doi": "10.1145/3793302.3793369",
+    "keywords": []
+  },
+  {
+    "id": "hal-05882336",
+    "title": "Trading Joules for Options: Exploring The Energy Price of Building Linux Kernel Configurations",
+    "authors": [
+      "Sophie Fortz",
+      "Quentin Perez",
+      "Mathieu Acher"
+    ],
+    "year": 2026,
+    "type": "Preprint",
+    "venue": "",
+    "url": "https://hal.science/hal-05882336v1",
+    "pdf": "https://hal.science/hal-05882336/document",
+    "doi": "",
+    "keywords": [
+      "Linux kernel",
+      "Deep variability",
+      "Software configurations",
+      "Empirical study",
+      "Empirical software validation"
+    ]
+  },
+  {
+    "id": "hal-05479340",
+    "title": "Users Pay Twice: The Hidden Energy Cost of Web Advertising",
+    "authors": [
+      "Samuel Pélissier",
+      "Naif Mehanna",
+      "Sterenn Roux",
+      "Quentin Perez",
+      "Walter Rudametkin",
+      "Johann Bourcier",
+      "Pierre Laperdrix"
+    ],
+    "year": 2026,
+    "type": "Conference paper",
+    "venue": "WWW 2026 - ACM Web Conference",
+    "url": "https://hal.science/hal-05479340v1",
+    "pdf": "https://hal.science/hal-05479340/document",
+    "doi": "10.1145/3774904.3792414",
+    "keywords": [
+      "Web",
+      "Energy Consumption",
+      "Tracking",
+      "Privacy"
+    ]
+  },
+  {
+    "id": "hal-05090865",
+    "title": "Evaluating the Energy Profile of Tasks Managed by Build Automation Tools in Continuous Integration Workflows: The Case of Apache Maven and Gradle",
+    "authors": [
+      "Sérgio Queiroz de Medeiros",
+      "Romain Lefeuvre",
+      "Benoit Combemale",
+      "Quentin Perez"
+    ],
+    "year": 2025,
+    "type": "Conference paper",
+    "venue": "ICT4S 2025 - International Conference on Information and Communications Technology for Sustainability",
+    "url": "https://hal.science/hal-05090865v2",
+    "pdf": "https://hal.science/hal-05090865/document",
+    "doi": "10.1109/ICT4S68164.2025.00011",
+    "keywords": [
+      "Java",
+      "Continuous integration",
+      "Gradle",
+      "Apache maven",
+      "Workflow",
+      "Energy profile",
+      "Build automation tools"
+    ]
+  },
+  {
+    "id": "hal-05166140",
+    "title": "On the Effect of Feature Reduction on Energy Consumption: An Exploratory Study",
+    "authors": [
+      "Xhevahire Tërnava",
+      "Romain Lefeuvre",
+      "Quentin Perez",
+      "Djamel Eddine Khelladi",
+      "Mathieu Acher",
+      "Benoît Combemale"
+    ],
+    "year": 2025,
+    "type": "Conference paper",
+    "venue": "SPLC 2025 - 29th ACM International Systems and Software Product Line Conference",
+    "url": "https://hal.science/hal-05166140v1",
+    "pdf": "https://hal.science/hal-05166140/document",
+    "doi": "10.1145/3744915.3748463",
+    "keywords": [
+      "Energy consumption",
+      "Configurable systems",
+      "Feature reduction"
+    ]
+  },
+  {
+    "id": "hal-04753097",
+    "title": "Software Frugality in an Accelerating World: the Case of Continuous Integration",
+    "authors": [
+      "Quentin Perez",
+      "Romain Lefeuvre",
+      "Thomas Degueule",
+      "Olivier Barais",
+      "Benoît Combemale"
+    ],
+    "year": 2024,
+    "type": "Preprint",
+    "venue": "",
+    "url": "https://hal.science/hal-04753097v1",
+    "pdf": "",
+    "doi": "10.48550/arXiv.2410.15816",
+    "keywords": [
+      "Software Engineering csSE"
+    ]
+  },
+  {
+    "id": "hal-03939933",
+    "title": "Dataset of open-source software developers labeled by their experience level in the project and their associated software metrics",
+    "authors": [
+      "Quentin Perez",
+      "Christelle Urtado",
+      "Sylvain Vauttier"
+    ],
+    "year": 2023,
+    "type": "Journal article",
+    "venue": "Data in Brief",
+    "url": "https://imt-mines-ales.hal.science/hal-03939933v1",
+    "pdf": "https://imt-mines-ales.hal.science/hal-03939933/document",
+    "doi": "10.1016/j.dib.2022.108842",
+    "keywords": [
+      "Software architecture",
+      "Maven",
+      "Spring",
+      "Java",
+      "Experienced developers",
+      "Software metrics",
+      "Github contributors",
+      "Empirical software engineering"
+    ]
+  },
+  {
+    "id": "hal-03951403",
+    "title": "MLinter: Learning Coding Practices from Examples-Dream or Reality?",
+    "authors": [
+      "Corentin Latappy",
+      "Quentin Perez",
+      "Thomas Degueule",
+      "Jean-Rémy Falleri",
+      "Christelle Urtado",
+      "Sylvain Vauttier",
+      "Xavier Blanc",
+      "Cédric Teyton"
+    ],
+    "year": 2023,
+    "type": "Conference paper",
+    "venue": "30th IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+    "url": "https://hal.science/hal-03951403v1",
+    "pdf": "https://hal.science/hal-03951403/document",
+    "doi": "10.1109/saner56733.2023.00092",
+    "keywords": [
+      "Software quality",
+      "Coding practices",
+      "Machine learning",
+      "CodeBERT"
+    ]
+  },
+  {
+    "id": "hal-04425802",
+    "title": "Model-Based DevOps: Foundations and Challenges",
+    "authors": [
+      "Benoit Combemale",
+      "Jean-Marc Jézéquel",
+      "Quentin Perez",
+      "Didier Vojtisek",
+      "Nico Jansen",
+      "Judith Michael",
+      "Florian Rademacher",
+      "Bernhard Rumpe",
+      "Andreas Wortmann",
+      "Jingxi Zhang"
+    ],
+    "year": 2023,
+    "type": "Conference paper",
+    "venue": "MODELS-C 2023 - ACM/IEEE International Conference on Model Driven Engineering Languages and Systems Companion",
+    "url": "https://inria.hal.science/hal-04425802v1",
+    "pdf": "https://inria.hal.science/hal-04425802/document",
+    "doi": "10.1109/MODELS-C59198.2023.00076",
+    "keywords": [
+      "DevOps",
+      "Digital twins",
+      "Evolution of engineering models",
+      "Models at runtime",
+      "Self-adaptation",
+      "Model-based software engineering"
+    ]
+  },
+  {
+    "id": "hal-04157804",
+    "title": "Pull Requests Integration Process Optimization: An Empirical Study",
+    "authors": [
+      "Agustín Olmedo",
+      "Gabriela Arévalo",
+      "Ignacio Cassol",
+      "Quentin Perez",
+      "Christelle Urtado",
+      "Sylvain Vauttier"
+    ],
+    "year": 2023,
+    "type": "Book chapter",
+    "venue": "Evaluation of Novel Approaches to Software Engineering",
+    "url": "https://imt-mines-ales.hal.science/hal-04157804v1",
+    "pdf": "https://imt-mines-ales.hal.science/hal-04157804/document",
+    "doi": "10.1007/978-3-031-36597-3_8",
+    "keywords": [
+      "Integration process efficiency",
+      "Software merging",
+      "Merge conflicts",
+      "Pull request",
+      "Pull-based development",
+      "Distributed version control system",
+      "Collaborative software development"
+    ]
+  },
+  {
+    "id": "hal-03895898",
+    "title": "A Software Engineering Approach to Digital Twin Architecture : The HUman at home projecT and Twin Cooperation of roBot and human project case studies",
+    "authors": [
+      "Gaëlic Bechu",
+      "Antoine Beugnard",
+      "Caroline Gl Cao",
+      "Quentin Perez",
+      "Christelle Urtado",
+      "Sylvain Vauttier"
+    ],
+    "year": 2022,
+    "type": "Poster",
+    "venue": "ETFA 2022 - IEEE 27th International Conference on Emerging Technologies and Factory Automation",
+    "url": "https://imt-mines-ales.hal.science/hal-03895898v1",
+    "pdf": "https://imt-mines-ales.hal.science/hal-03895898/document",
+    "doi": "",
+    "keywords": [
+      "Digital Twin",
+      "Model-Driven Engineering",
+      "Architecture Deployment",
+      "TwinCoBot"
+    ]
+  },
+  {
+    "id": "hal-03832378",
+    "title": "A software engineering point of view on digital twin architecture",
+    "authors": [
+      "Gaëlic Bechu",
+      "Antoine Beugnard",
+      "Caroline Gl Cao",
+      "Quentin Perez",
+      "Christelle Urtado",
+      "Sylvain Vauttier"
+    ],
+    "year": 2022,
+    "type": "Conference paper",
+    "venue": "ETFA 2022 - IEEE 27th International Conference on Emerging Technologies and Factory Automation",
+    "url": "https://imt-mines-ales.hal.science/hal-03832378v1",
+    "pdf": "https://imt-mines-ales.hal.science/hal-03832378/document",
+    "doi": "10.1109/ETFA52439.2022.9921617",
+    "keywords": [
+      "TwinCoBot",
+      "Architecture Deployment",
+      "Model-Driven Engineering",
+      "Digital Twin"
+    ]
+  },
+  {
+    "id": "hal-03862279",
+    "title": "Déploiement dirigé par les modèles de jumeaux numériques dans les environnements intelligents",
+    "authors": [
+      "Gaëlic Bechu",
+      "Antoine Beugnard",
+      "Caroline Gl Cao",
+      "Quentin Perez",
+      "Christelle Urtado",
+      "Sylvain Vauttier"
+    ],
+    "year": 2022,
+    "type": "Conference paper",
+    "venue": "HUT LaConf 2022 - L'interdisciplinarité au service des environnements intelligents",
+    "url": "https://imt-mines-ales.hal.science/hal-03862279v1",
+    "pdf": "https://imt-mines-ales.hal.science/hal-03862279/document",
+    "doi": "",
+    "keywords": [
+      "Jumeau numérique",
+      "Ingénierie logicielle dirigée par les modèles",
+      "Déploiement d'architectures logicielles",
+      "Environnements intelligents"
+    ]
+  },
+  {
+    "id": "hal-03654959",
+    "title": "Mining Experienced Developers in Open-source Projects",
+    "authors": [
+      "Quentin Perez",
+      "Christelle Urtado",
+      "Sylvain Vauttier"
+    ],
+    "year": 2022,
+    "type": "Conference paper",
+    "venue": "ENASE 2022 - 17th International Conference on Evaluation of Novel Approaches to Software Engineering",
+    "url": "https://imt-mines-ales.hal.science/hal-03654959v1",
+    "pdf": "https://imt-mines-ales.hal.science/hal-03654959/document",
+    "doi": "10.5220/0011071800003176",
+    "keywords": [
+      "Empirical Software Engineering",
+      "Developer classification",
+      "Artificial Intelligence",
+      "Software engineering"
+    ]
+  },
+  {
+    "id": "hal-03701748",
+    "title": "Model-driven deployment of Digital Twins for Smart Environments - The HUman at home projecT case study",
+    "authors": [
+      "Alireza Asvadi",
+      "Gaëlic Bechu",
+      "Antoine Beugnard",
+      "Caroline G. L. Cao",
+      "Christophe Lohr",
+      "Panagiotis Papadakis",
+      "Quentin Perez",
+      "Christelle Urtado",
+      "Sylvain Vauttier"
+    ],
+    "year": 2022,
+    "type": "Poster",
+    "venue": "Journées nationales du GDR GPL 2022",
+    "url": "https://hal.science/hal-03701748v1",
+    "pdf": "https://hal.science/hal-03701748/document",
+    "doi": "",
+    "keywords": [
+      "Model Driven Deployment",
+      "HUT",
+      "HUman aT home",
+      "GT VOCA",
+      "TwinCoBot",
+      "Digital twins",
+      "Smart Environments",
+      "Sofware architecture"
+    ]
+  },
+  {
+    "id": "hal-03177423",
+    "title": "Bug or not bug? That is the question",
+    "authors": [
+      "Quentin Perez",
+      "Pierre-Antoine Jean",
+      "Christelle Urtado",
+      "Sylvain Vauttier"
+    ],
+    "year": 2021,
+    "type": "Conference paper",
+    "venue": "ICPC 2021 - 29th IEEE/ACM International Conference on Program Comprehension",
+    "url": "https://imt-mines-ales.hal.science/hal-03177423v1",
+    "pdf": "https://imt-mines-ales.hal.science/hal-03177423/document",
+    "doi": "10.1109/ICPC52881.2021.00014",
+    "keywords": [
+      "Genetic Algorithm",
+      "Neural Network Optimization",
+      "Natural Language Processing",
+      "Empirical Software Engineering",
+      "Bug Tickets",
+      "Bug Classification"
+    ]
+  },
+  {
+    "id": "tel-03517320",
+    "title": "Gestion des contributions architecturales dans les projets logiciels : Métriques, analyses empiriques et apprentissage machine",
+    "authors": [
+      "Quentin Perez"
+    ],
+    "year": 2021,
+    "type": "PhD thesis",
+    "venue": "",
+    "url": "https://theses.hal.science/tel-03517320v1",
+    "pdf": "https://theses.hal.science/tel-03517320/document",
+    "doi": "10.70675/968ed3c5z4890z4037z99e8zc02ebda8670e",
+    "keywords": [
+      "Metrics",
+      "Software Architecture",
+      "Software Contribution",
+      "Software Engineering",
+      "Machine Learning",
+      "Contribution logicielle",
+      "Métriques",
+      "Génie logiciel",
+      "Apprentissage machine",
+      "Architecture logicielle"
+    ]
+  },
+  {
+    "id": "hal-03173312",
+    "title": "Towards Profiling Runtime Architecture Code Contributors in Software Projects",
+    "authors": [
+      "Quentin Perez",
+      "Alexandre Le Borgne",
+      "Christelle Urtado",
+      "Sylvain Vauttier"
+    ],
+    "year": 2021,
+    "type": "Conference paper",
+    "venue": "ENASE 2021 - 16th International conference on Evaluation of Novel Approaches to Software Engineering",
+    "url": "https://imt-mines-ales.hal.science/hal-03173312v1",
+    "pdf": "https://imt-mines-ales.hal.science/hal-03173312/document",
+    "doi": "10.5220/0010495804290436",
+    "keywords": [
+      "Code ownership",
+      "Empirical software engineering",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "hal-02194787",
+    "title": "An Empirical Study about Software Architecture Configuration Practices with the Java Spring Framework",
+    "authors": [
+      "Quentin Perez",
+      "Alexandre Le Borgne",
+      "Christelle Urtado",
+      "Sylvain Vauttier"
+    ],
+    "year": 2019,
+    "type": "Conference paper",
+    "venue": "SEKE: Software Engineering and Knowledge Engineering",
+    "url": "https://hal.science/hal-02194787v1",
+    "pdf": "https://hal.science/hal-02194787/document",
+    "doi": "10.18293/SEKE2019-202",
+    "keywords": [
+      "Empirical software engineering",
+      "Spring framework",
+      "Software architecture",
+      "Architecture configuration",
+      "Architecture deployment",
+      "GitHub open-source project"
+    ]
+  }
+]

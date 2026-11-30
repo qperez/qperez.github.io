@@ -1,0 +1,47 @@
+{% assign pubs = site.data.publications %}
+{% assign years = pubs | map: "year" | uniq | sort | reverse %}
+{% assign types = pubs | map: "type" | uniq | sort %}
+
+<form class="pub-filters" role="search" aria-label="Filter publications" onsubmit="return false">
+  <div class="pub-field pub-field-search">
+    <label for="pub-search">Search</label>
+    <input id="pub-search" type="search" placeholder="Title, author, venue, keyword" autocomplete="off">
+  </div>
+  <div class="pub-field">
+    <label for="pub-year">Year</label>
+    <select id="pub-year">
+      <option value="">All years</option>
+      {% for y in years %}<option value="{{ y }}">{{ y }}</option>{% endfor %}
+    </select>
+  </div>
+  <div class="pub-field">
+    <label for="pub-type">Type</label>
+    <select id="pub-type">
+      <option value="">All types</option>
+      {% for t in types %}<option value="{{ t }}">{{ t }}</option>{% endfor %}
+    </select>
+  </div>
+  <button id="pub-clear" type="button">Clear filters</button>
+</form>
+<p class="pub-count" role="status"><span id="pub-count">{{ pubs.size }}</span> publications</p>
+
+<div id="pub-list">
+{% for p in pubs %}
+<article class="pub-item" data-year="{{ p.year }}" data-type="{{ p.type | escape }}" data-search="{{ p.title | escape }} {{ p.authors | join: ' ' | escape }} {{ p.venue | escape }} {{ p.type }} {{ p.year }} {{ p.keywords | join: ' ' | escape }}">
+<div class="pub-meta"><strong>{{ p.year }}</strong><span>{{ p.type }}</span></div>
+<div class="pub-body">
+<h2>{{ p.title }}</h2>
+<p class="pub-authors"><span class="sr-only">Authors: </span>{{ p.authors | join: ", " }}</p>
+{% if p.venue != "" %}<p class="pub-venue"><span class="sr-only">Published in: </span>{{ p.venue }}</p>{% endif %}
+{% if p.keywords.size > 0 %}<p class="pub-keywords"><span class="sr-only">Keywords: </span>{{ p.keywords | join: " · " }}</p>{% endif %}
+<p class="pub-links">
+{% if p.url != "" %}<a href="{{ p.url }}" target="_blank" rel="noopener">HAL<span class="sr-only"> page of “{{ p.title }}” (opens in a new tab)</span></a>{% endif %}
+{% if p.pdf != "" %}<a href="{{ p.pdf }}" target="_blank" rel="noopener">PDF<span class="sr-only"> of “{{ p.title }}” (opens in a new tab)</span></a>{% endif %}
+{% if p.doi != "" %}<a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">DOI<span class="sr-only"> of “{{ p.title }}” (opens in a new tab)</span></a>{% endif %}
+</p>
+</div>
+</article>
+{% endfor %}
+</div>
+<p id="pub-none" role="status" hidden>No publications match the filters.</p>
+<script src="{{ '/assets/js/publications.js' | relative_url }}"></script>
