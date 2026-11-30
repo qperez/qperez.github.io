@@ -202,12 +202,28 @@ a {
     height: 40px;
     position: fixed;
     bottom: 15%;
-    right: 20%;
+    /* Center the button in the free margin to the right of the content column.
+       - The content is centered and at most 64rem wide, so each side margin is
+         (100vw - 64rem) / 2.
+       - `right` is the distance from the viewport edge to the button's right edge.
+         To center the button, its middle must sit at half a margin from the edge:
+         (100vw - 64rem) / 4, minus half the button width (80px / 2 = 40px).
+       - At 1224px wide the margin is exactly 100px, so right = 10px (see the
+         max-width: 1224px media query below, which hides the button under that). */
+    right: calc((100vw - 64rem) / 4 - 40px);
     display: none;
     text-align: center;
     padding-top: 5px;
     color: #ffffff;
     background-color: $header-bg-color;
+  }
+
+  /* Not enough space beside the content (needs >= 100px margin): hide it.
+     !important because jQuery fadeIn() sets an inline display. */
+  @media (max-width: 1224px) {
+    .scrollup {
+      display: none !important;
+    }
   }
 
   img {
