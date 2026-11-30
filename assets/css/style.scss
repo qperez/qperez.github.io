@@ -33,6 +33,7 @@
 .pub-pager button { min-width: 2.25rem; min-height: 2.25rem; padding: 0 .6rem; font: inherit; font-size: .9rem; color: $body-link-color; background: none; border: 0; border-bottom: 2px solid transparent; border-radius: 0; cursor: pointer; }
 .pub-pager button:hover:not(:disabled) { text-decoration: underline; }
 .pub-pager button[aria-current="page"] { color: $section-headings-color; font-weight: 700; border-bottom-color: $section-headings-color; }
+.pub-pager .pub-viewall { margin-left: auto; text-decoration: underline; }
 .pub-pager button:disabled { color: $body-text-color; opacity: .6; cursor: default; }
 .pub-pager button:focus-visible { outline: 3px solid $body-link-color; outline-offset: 2px; }
 @media (max-width: 600px) { .pub-item { grid-template-columns: 1fr; gap: .3rem; } .pub-meta { flex-direction: row; gap: .75rem; align-items: baseline; } }

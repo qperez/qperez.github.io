@@ -8,7 +8,7 @@
       none = document.getElementById("pub-none"),
       pager = document.getElementById("pub-pager"),
       items = Array.prototype.slice.call(document.querySelectorAll(".pub-item")),
-      matches = items, page = 1;
+      matches = items, page = 1, viewAll = false;
   if (!q) return;
 
   function norm(s) {
@@ -39,9 +39,10 @@
   }
 
   function render() {
-    var pages = Math.max(1, Math.ceil(matches.length / PER_PAGE)),
-        start = (page - 1) * PER_PAGE,
-        shown = matches.slice(start, start + PER_PAGE);
+    var perPage = viewAll ? Math.max(matches.length, 1) : PER_PAGE,
+        pages = Math.max(1, Math.ceil(matches.length / perPage)),
+        start = (page - 1) * perPage,
+        shown = matches.slice(start, start + perPage);
     items.forEach(function (el) { el.hidden = shown.indexOf(el) === -1; });
 
     count.textContent = matches.length === 0 ? "0 publications" :
@@ -49,13 +50,26 @@
     none.hidden = matches.length !== 0;
 
     pager.textContent = "";
-    pager.hidden = pages <= 1;
-    if (pages <= 1) return;
-    pager.appendChild(button("Previous page", "Previous", page - 1, { disabled: page === 1 }));
-    for (var i = 1; i <= pages; i++) {
-      pager.appendChild(button("Page " + i, String(i), i, { current: i === page }));
+    pager.hidden = matches.length <= PER_PAGE;
+    if (pager.hidden) return;
+    if (!viewAll) {
+      pager.appendChild(button("Previous page", "Previous", page - 1, { disabled: page === 1 }));
+      for (var i = 1; i <= pages; i++) {
+        pager.appendChild(button("Page " + i, String(i), i, { current: i === page }));
+      }
+      pager.appendChild(button("Next page", "Next", page + 1, { disabled: page === pages }));
     }
-    pager.appendChild(button("Next page", "Next", page + 1, { disabled: page === pages }));
+    var toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "pub-viewall";
+    toggle.textContent = viewAll ? "Show 10 per page" : "View all";
+    toggle.addEventListener("click", function () {
+      viewAll = !viewAll;
+      page = 1;
+      render();
+      pager.querySelector(".pub-viewall").focus();
+    });
+    pager.appendChild(toggle);
   }
 
   function go(n) {
